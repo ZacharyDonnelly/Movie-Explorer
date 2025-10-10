@@ -1,0 +1,56 @@
+  [
+    {
+      "id": "2",
+      "title": "The Dark Knight",
+      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "year": "2008",
+      "rating": 9.0,
+      "genres": [
+        "Action",
+        "Drama",
+        "Crime"
+      ],
+      "overview": "Batman faces the Joker, a criminal mastermind who plunges Gotham into chaos.",
+      "runtime": 152
+    },
+    {
+      "id": "3",
+      "title": "Interstellar",
+      "poster": "https://image.tmdb.org/t/p/original/fZYl4hG1Xve39hqeEN7q6UJsWPF.jpg",
+      "year": "2014",
+      "rating": 8.6,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "runtime": 169
+    },
+    {
+      "id": "4",
+      "title": "The Matrix",
+      "poster": "https://image.tmdb.org/t/p/w200/gqlCBKaf8DWmVy4sIDNDOclOXSg.jpg",
+      "year": "1999",
+      "rating": 8.7,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "overview": "A computer hacker learns the true nature of his reality and his role in the war against its controllers.",
+      "runtime": 136
+    },
+    {
+      "id": "5",
+      "title": "Pulp Fiction",
+      "poster": "https://image.tmdb.org/t/p/w500/jYqKxBbAUdfKq3BfHKivJytFiPL.jpg",
+      "year": "1994",
+      "rating": 8.9,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "overview": "The lives of two mob hitmen, a boxer, and others intertwine in four tales of violence and redemption.",
+      "runtime": 154
+    }
+  ]

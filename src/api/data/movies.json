@@ -1,0 +1,135 @@
+[
+  {
+    "id": "1",
+    "title": "Inception",
+    "poster": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+    "year": "2010",
+    "rating": 8.8,
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "overview": "A skilled thief is given a chance at redemption if he can successfully perform an inception.",
+    "runtime": 148
+  },
+  {
+    "id": "2",
+    "title": "The Dark Knight",
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "year": "2008",
+    "rating": 9.0,
+    "genres": [
+      "Action",
+      "Drama",
+      "Crime"
+    ],
+    "overview": "Batman faces the Joker, a criminal mastermind who plunges Gotham into chaos.",
+    "runtime": 152
+  },
+  {
+    "id": "3",
+    "title": "Interstellar",
+    "poster": "https://image.tmdb.org/t/p/original/fZYl4hG1Xve39hqeEN7q6UJsWPF.jpg",
+    "year": "2014",
+    "rating": 8.6,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "runtime": 169
+  },
+  {
+    "id": "4",
+    "title": "The Matrix",
+    "poster": "https://image.tmdb.org/t/p/w200/gqlCBKaf8DWmVy4sIDNDOclOXSg.jpg",
+    "year": "1999",
+    "rating": 8.7,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "overview": "A computer hacker learns the true nature of his reality and his role in the war against its controllers.",
+    "runtime": 136
+  },
+  {
+    "id": "5",
+    "title": "Pulp Fiction",
+    "poster": "https://image.tmdb.org/t/p/w500/jYqKxBbAUdfKq3BfHKivJytFiPL.jpg",
+    "year": "1994",
+    "rating": 8.9,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "overview": "The lives of two mob hitmen, a boxer, and others intertwine in four tales of violence and redemption.",
+    "runtime": 154
+  },
+  {
+    "id": "6",
+    "title": "Fight Club",
+    "poster": "https://image.tmdb.org/t/p/w500/bptfVGEQuv6vDTIMVCHjJ9Dz8PX.jpg",
+    "year": "1999",
+    "rating": 8.8,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "An insomniac office worker and a soap maker form an underground fight club with unexpected consequences.",
+    "runtime": 139
+  },
+  {
+    "id": "7",
+    "title": "The Shawshank Redemption",
+    "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+    "year": "1994",
+    "rating": 9.3,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "Two imprisoned men bond over a number of years, finding solace and eventual redemption.",
+    "runtime": 142
+  },
+  {
+    "id": "8",
+    "title": "Forrest Gump",
+    "poster": "https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
+    "year": "1994",
+    "rating": 8.8,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "overview": "The story of Forrest Gump, a man with a low IQ who influences major historical events.",
+    "runtime": 142
+  },
+  {
+    "id": "9",
+    "title": "Avengers: Endgame",
+    "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    "year": "2019",
+    "rating": 8.4,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "overview": "After the devastating events of Infinity War, the Avengers assemble once more to undo Thanos' actions.",
+    "runtime": 181
+  },
+  {
+    "id": "10",
+    "title": "The Godfather",
+    "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "year": "1972",
+    "rating": 9.2,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "overview": "The aging patriarch of an organized crime dynasty transfers control of his empire to his reluctant son.",
+    "runtime": 175
+  }
+]
