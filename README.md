@@ -2,12 +2,16 @@
 
 ## 🚀 How to Start the App
 
-1. __Install dependencies:__
+1. __Clone the repo:__
+
+- `git clone https://github.com/ZacharyDonnelly/Movie-Explorer.git`
+
+2. __Install dependencies:__
 
 - `cd movie-explorer`
 - `npm install`
 
-2. __Start the development server__
+3. __Start the development server__
 
 - `npm start` (The app will run at http://localhost:3000)
 
@@ -21,7 +25,7 @@ __Run all tests using:__
 ## 📄 Available Pages
 
 - `/` — **Landing Page** with trending movies and "Start Exploring" button  
-- `/search` — **Search View** with typeahead and favorites support  
+- `/search` — **Search View** with typeahead support  
 - `/movie/:id` — **Movie Details Page** showing full movie info  
 - `/favorites` — **Favorites Page** with saved movies and remove/clear options  
 
