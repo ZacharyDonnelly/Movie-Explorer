@@ -35,7 +35,17 @@ const Landing: React.FC = () => {
     <main className="min-h-screen bg-gray-900 text-white px-4 py-12 relative">
       <button
         onClick={() => navigate("/favorites")}
-        className="absolute top-4 right-4 bg-green-600 hover:bg-green-700 transition-colors px-4 py-2 rounded text-sm font-semibold shadow-lg z-10"
+        className="
+    absolute top-4 right-4
+    bg-blue-600 hover:bg-blue-700
+    transition-colors
+    px-3 py-1.5 sm:px-4 sm:py-2
+    rounded
+    text-xs sm:text-sm font-semibold
+    shadow-lg
+    z-10
+    whitespace-nowrap
+  "
         aria-label="Go to Favorites"
       >
         Favorites
